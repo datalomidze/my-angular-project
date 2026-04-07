@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "1home": {
+    "4leqcia": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -57,10 +57,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "1home:build:production"
+              "buildTarget": "4leqcia:build:production"
             },
             "development": {
-              "buildTarget": "1home:build:development"
+              "buildTarget": "4leqcia:build:development"
             }
           },
           "defaultConfiguration": "development"
